@@ -1,0 +1,8 @@
+python -m venv myenv - to create environment
+C:/Vicky/FastAPI/myenv/Scripts/Activate.ps1 - to activate environment
+deactivate - to deactivate the environment
+pip install fastapi uvicorn - to install fastapi and server
+uvicorn main:app --reload  - to run the python file
+pip install sqlalchemy psycopg2  - for connecting databases
+pip list - to get the list of all installed packages
+from pydantic import BaseModel - for data validation in models.py
